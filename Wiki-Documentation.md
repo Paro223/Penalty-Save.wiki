@@ -54,7 +54,7 @@ The difficulty turned out how I hoped. On the first kick you have about 750 ms t
 <img width="3024" height="4032" alt="IMG_5622" src="https://github.com/user-attachments/assets/455d5d68-2236-42ea-b343-1076bf3b7cc5" />
 
 
-Demo video: (YouTube l
+Demo video: [[text](url)](https://youtu.be/llYnAVYO-cc)
 
 
 (photo of the full setup)
