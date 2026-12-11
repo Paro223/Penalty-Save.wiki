@@ -78,5 +78,12 @@ I made a penalty kick game that runs completely on the DE1-SoC. It uses an FSM f
 - https://www.reddit.com/r/FPGA/comments/b40uqt/beginner_tips_for_quartus_and_questa/ (used to see past users struggles and any potential problems they may have occurred as a student)
 
 
-Credits
+## Credits
+Help of AI
+
+- I used Gemini and Claude as AI assistants as it helped me search up things real time while working through the project. To start off I asked it to find me different projects so I could get a sense of where to start and what format to use. Then I wrote all my ideas down for a game and asked it if would be a feasible project. I then had it create the basic backbone and added my features that I found online and through past labs, like the clock mechanisms,  the random shot chooser, and the VGA display. AI was very helpful in helping me with compiling issues as well as my board. I made sure to go through the final code, understand the mechanisms, added some comments where I felt it was necessary for my understanding. I also I tested it myself multiple times and had AI run some sims as well. 
+
+Original Work 
+
+- Even though AI was a huge help, I did not let it dictate my work. There were moments where AI suggested to keep it simpler, like not changing the speed of the ball as the fourth penalty arrives, I decided it would be more realistic and more fun that way. I came up with the whole idea of the whole game and used AI has a helping tool like other engineers do to better understand a topic. I also added the two player mode as I felt it would be a great addition. I fixed all the issues, some with the help of AI, tested the game over and over again, got the perfect ball and net size, and made sure the board could handle all the controls. Overall it was a great experience, and seeing myself build this has been a highlight of my life, I've only ever seen these in movies, but after this I feel like one of those characters myself. 
 
